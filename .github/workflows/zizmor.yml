@@ -31,7 +31,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run zizmor 🌈
-        uses: zizmorcore/zizmor-action@cc914d7f3750a2d13d75c7f184a1060aa0e9d482 # v0.6.4
+        uses: zizmorcore/zizmor-action@a818f16177a5395fc11d3c73577caabaa7119391 # v0.9.1
         with:
           # Fork and Dependabot PRs get a read-only token, so SARIF upload to code scanning is not possible.
           advanced-security: ${{ github.event.pull_request.head.repo.fork != true && github.actor != 'dependabot[bot]' }}
